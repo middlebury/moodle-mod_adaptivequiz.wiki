@@ -1,4 +1,4 @@
-* [[Home|Adaptive Quiz]]
+* [[Adaptive Quiz|Home]]
 * [[Adaptive Quiz Permissions]]
 * [[Creating Difficulty Levels for Questions]]
 * [[Assigning Tags to Questions]]
